@@ -12,7 +12,7 @@ This repository is a collection of Jupyter notebooks using the Alpaca API. Below
 ### Strategy Notebooks - Using the Alpaca API to Build Trading Strategies!
  - [DeX and CeX Arbitrage Bot](https://github.com/alpacahq/notebooks/blob/master/strategies/DeX_CeX_Arb.ipynb): Learn how to build a crypto arbitrage bot that trades when the price of an asset is different on a centralized exchange versus a decentralized exchange. The link to the associated article is [Crypto Arbitrage on Decentralized and Centralized Exchanges](https://alpaca.markets/learn/arbitrage-on-decentralized-exchange-centralized-exchange/).
 
- - [Ethereum Dollar Cost Average Bot](https://github.com/alpacahq/notebooks/blob/master/strategies/dollar_cost_average.ipynb): Building a live bot that dollar cost averages into Ethereum over any previously specified timeframe. The link to the associated article is [Build a Dollar Cost Average Bot with Crypto API](https://alpaca.markets/learn/building-a-dollar-cost-average-bot-with-the-alpaca-crypto-api/).
+ - [Ethereum Dollar Cost Average Bot](https://github.com/alpacahq/notebooks/blob/master/strategies/dollar_cost_average.ipynb): Building a live bot that dollar cost averages into Ethereum over any previously specified timeframe.
 
  - [Pairs Trading Dogecoin and Shiba Inu Token](https://github.com/alpacahq/notebooks/blob/master/strategies/pairs_trading.ipynb): Using the Alpaca Crypto API to simulate a pairs trading strategy between Dogecoin and Shiba Inu token. The link to the associated article is [Pairs Trading Dogecoin and Shiba Inu with Alpaca Crypto API](https://alpaca.markets/learn/pairs-trading-dogecoin-and-shiba-inu-with-alpacas-crypto-api/).
 
